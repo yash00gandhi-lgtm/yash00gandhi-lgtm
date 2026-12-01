@@ -18,8 +18,6 @@
 
 <img src="profile/cards/trophies.svg" width="100%" alt="trophies"/>
 
-<img src="profile/cards/achievements.svg" width="100%" alt="achievements"/>
-
 <table><tr><td width="50%"><a href="https://github.com/yash00gandhi-lgtm/SmartDesk"><img src="profile/cards/project-0.svg" width="100%" alt="project-0"/></a></td><td width="50%"><a href="https://github.com/yash00gandhi-lgtm/LearnLoop"><img src="profile/cards/project-1.svg" width="100%" alt="project-1"/></a></td></tr><tr><td width="50%"><a href="https://github.com/yash00gandhi-lgtm/AI_Simulator"><img src="profile/cards/project-2.svg" width="100%" alt="project-2"/></a></td><td width="50%"><a href="https://github.com/yash00gandhi-lgtm/hiredsense"><img src="profile/cards/project-3.svg" width="100%" alt="project-3"/></a></td></tr><tr></tr></table>
 
 <p align="center"><a href="mailto:yash00gandhi@gmail.com"><img src="profile/cards/btn-email.svg" width="23.4%" alt="Email"/></a> <a href="https://www.linkedin.com/in/yash-gandhi-176b19366"><img src="profile/cards/btn-linkedin.svg" width="23.4%" alt="LinkedIn"/></a> <a href="https://yash00gandhi-lgtm.github.io/Yash_Portfolio/"><img src="profile/cards/btn-portfolio.svg" width="23.4%" alt="Portfolio"/></a> <a href="https://github.com/yash00gandhi-lgtm"><img src="profile/cards/btn-github.svg" width="23.4%" alt="GitHub"/></a></p>
